@@ -43,7 +43,12 @@ const CartProvider = ({ children }) => {
     );
   };
 
-  const value = { cartItems, addToCart, removeFromCart, changeQuantity, cartCount };
+  const clearCart = () => {
+    setCartItems([]);
+    setCartCount(0);
+  };
+
+  const value = { cartItems, addToCart, removeFromCart, changeQuantity, cartCount, clearCart };
 
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 };
