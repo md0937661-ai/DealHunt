@@ -1,4 +1,4 @@
-import React, { useState, useContext } from "react";
+import { useState, useContext } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { FaTimes, FaBars, FaSun, FaMoon, FaChevronDown } from "react-icons/fa";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
@@ -23,7 +23,7 @@ const Navbar = () => {
   const toggleDropdown = () => setDropdown(!dropdown);
 
   return (
-    <nav className="relative">
+    <nav className="sticky top-0 z-50">
       {/* Navbar Container */}
       <div
         className={`flex justify-between items-center z-50 shadow-xl px-5 lg:px-20 py-3 transition duration-300 
